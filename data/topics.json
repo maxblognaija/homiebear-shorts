@@ -1,0 +1,228 @@
+{
+  "channel": "homiebear",
+  "updated": "2026-12-31",
+  "notes": "One topic per Short. Facts are written from the listed source only. Add new topics at the end of the list; runs pick the first topic that is not in data/state.json yet.",
+  "topics": [
+    {
+      "id": "amalgamation-1914",
+      "title": "Why Britain joined Nigeria into one country in 1914",
+      "facts": [
+        "On 1 January 1914, Britain joined the Northern and Southern Protectorates into one Colony and Protectorate of Nigeria.",
+        "Sir Frederick Lugard led the merger and became the first governor-general.",
+        "The north and south had been run as two separate administrations, with different laws and different tax systems. Lugard had to unify them.",
+        "Lagos stayed the capital, and the north and south kept very different traditions of British rule.",
+        "The name Nigeria was first used in 1897 by the British journalist Flora Shaw, who later married Lugard."
+      ],
+      "source": {
+        "name": "Britannica",
+        "url": "https://www.britannica.com/place/Nigeria/Nigeria-as-a-colony"
+      }
+    },
+    {
+      "id": "aba-womens-war-1929",
+      "title": "The women who shut down colonial offices in 1929",
+      "facts": [
+        "In November and December 1929, thousands of Igbo women protested in Calabar and Owerri provinces in eastern Nigeria.",
+        "They were angry about a new tax on women and about the warrant chiefs who collected taxes.",
+        "The women used a practice called sitting on a man: singing and dancing outside a chief's house until he resigned.",
+        "They burned Native Court buildings, released prisoners and blocked train lines.",
+        "Colonial police and troops fired on the crowds and killed more than 50 women."
+      ],
+      "source": {
+        "name": "BlackPast",
+        "url": "https://blackpast.org/global-african-history/aba-womens-riots-november-december-1929"
+      }
+    },
+    {
+      "id": "benin-bronzes-1897",
+      "title": "Why British troops burned Benin City in 1897",
+      "facts": [
+        "In January 1897, a British trade mission on its way to Benin City was attacked. Seven British delegates and 230 African carriers were killed.",
+        "In February 1897, a British force captured Benin City.",
+        "The Oba's palace was burned and partly destroyed, and thousands of objects were looted.",
+        "The Benin Bronzes were mostly brass, ivory and wood. They were made from at least the 1500s by a guild working for the Oba.",
+        "In December 2022, Germany returned 20 Benin Bronzes to Nigeria."
+      ],
+      "source": {
+        "name": "British Museum",
+        "url": "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes"
+      }
+    },
+    {
+      "id": "coups-1966",
+      "title": "How two coups in one year led to the Biafran war",
+      "facts": [
+        "On 15 January 1966, a group of army officers led by Major Chukwuma Nzeogwu launched a coup. Prime Minister Abubakar Tafawa Balewa and several regional leaders were killed.",
+        "General Johnson Aguiyi-Ironsi then took power.",
+        "On 29 July 1966, northern officers led a counter-coup and killed Ironsi. Yakubu Gowon became head of state.",
+        "Thousands of Igbo people were killed in attacks in the north, and many fled back to the east.",
+        "On 30 May 1967, Emeka Ojukwu declared the eastern region the Republic of Biafra. The war began in July 1967."
+      ],
+      "source": {
+        "name": "Britannica",
+        "url": "https://www.britannica.com/event/Nigerian-Civil-War"
+      }
+    },
+    {
+      "id": "pele-ceasefire-1969",
+      "title": "Did Pele really stop the Nigerian civil war for 48 hours?",
+      "facts": [
+        "In 1969, while the civil war was still going on, Pele and his club Santos came to Nigeria. He played in Benin City, close to the front line.",
+        "The popular story says both sides stopped fighting for 48 hours so that Pele could play.",
+        "The BBC reports that the wider agreement in Nigeria is that this story is not true. If the fighting paused, it did not last.",
+        "The visit still changed Nigerian football. Nigeria began to copy Brazil's style and later hired Brazilian coach Otto Gloria.",
+        "With Otto Gloria, Nigeria won the Africa Cup of Nations for the first time in 1980."
+      ],
+      "source": {
+        "name": "BBC Sport Africa",
+        "url": "https://www.bbc.com/sport/football/64763393"
+      }
+    },
+    {
+      "id": "abuja-capital-1991",
+      "title": "Why Abuja replaced Lagos as Nigeria's capital",
+      "facts": [
+        "Lagos was the capital of Nigeria until 1991. By the 1970s it was crowded, polluted and had heavy traffic.",
+        "The Federal Capital Territory was created in 1976. The site was chosen for its central location, easy access, low population density and room to grow.",
+        "Abuja was the first planned city built in Nigeria. It was built on the Chukuku Hills.",
+        "Abuja officially became the capital in December 1991. Lagos is still the country's main commercial city."
+      ],
+      "source": {
+        "name": "Britannica",
+        "url": "https://www.britannica.com/place/Abuja-national-capital-Nigeria"
+      }
+    },
+    {
+      "id": "june-12-1993",
+      "title": "The election Nigeria cancelled in 1993",
+      "facts": [
+        "On 12 June 1993, Nigerians voted in a presidential election after nearly a decade of military rule.",
+        "Observers called it the freest and fairest election in Nigerian history.",
+        "Moshood Abiola of the Social Democratic Party built a clear lead, with votes across ethnic and religious lines.",
+        "The military government of Ibrahim Babangida annulled the result before the official winner was announced.",
+        "Abiola was arrested in 1994 and died in detention in 1998. In 2019, June 12 became Nigeria's Democracy Day."
+      ],
+      "source": {
+        "name": "Britannica",
+        "url": "https://www.britannica.com/biography/Moshood-Kashimawo-Olawale-Abiola"
+      }
+    },
+    {
+      "id": "nollywood-1992",
+      "title": "How one video cassette started Nollywood",
+      "facts": [
+        "In 1992, Living in Bondage came out on video cassette in Nigeria. It was directed by Chris Obi Rapu.",
+        "The film follows a man who joins a ritual cult to get rich. It became a huge hit and sold straight from video shops.",
+        "Its producer was Kenneth Nnebue, a trader in video cassettes. It is said he had a large stock of blank tapes to sell.",
+        "The straight-to-video model changed Nigerian cinema. Nollywood is now the second largest film industry in the world by output, after Bollywood."
+      ],
+      "source": {
+        "name": "Britannica",
+        "url": "https://www.britannica.com/topic/Nollywood"
+      }
+    },
+    {
+      "id": "bight-of-biafra",
+      "title": "How the slave trade reshaped south-east Nigeria",
+      "facts": [
+        "From the 16th to the 19th century, the Bight of Biafra was a centre of the transatlantic slave trade.",
+        "Traders based mainly at Brass, Bonny, Opobo and Old Calabar sent more than one million captive Africans across the Atlantic.",
+        "By the 1830s, palm oil had passed slaves as the main export from the region.",
+        "Petroleum was found in the Niger Delta in the late 1950s and later became the region's biggest resource."
+      ],
+      "source": {
+        "name": "Britannica and Slavery and Remembrance",
+        "url": "https://www.britannica.com/place/Bight-of-Biafra"
+      }
+    },
+    {
+      "id": "english-language",
+      "title": "Why English is Nigeria's official language",
+      "facts": [
+        "Nigeria has hundreds of languages and more than 250 ethnic groups. People from different groups need one language to talk to each other.",
+        "Britain ruled Nigeria as a colony and protectorate until independence on 1 October 1960. English was the language of government, courts and schools.",
+        "The official language of Nigeria is English. Hausa, Yoruba, Igbo, Fula and English Creole are also widely spoken.",
+        "Hausa was the official language of the north for much of the 1950s and 1960s."
+      ],
+      "source": {
+        "name": "Britannica",
+        "url": "https://www.britannica.com/place/Nigeria/Languages"
+      }
+    },
+    {
+      "id": "boko-haram-2009",
+      "title": "How Boko Haram began",
+      "facts": [
+        "Boko Haram was founded in 2002 in Maiduguri by the Islamist cleric Mohammed Yusuf.",
+        "The group began as an offshoot of the Salafi movement. Its aim was to set up a fundamentalist Islamic state with sharia law.",
+        "In 2009, a police crackdown set off an armed uprising in the north-east. Government forces killed more than 800 people in the fighting that followed.",
+        "Mohammed Yusuf was killed in police custody. Abubakar Shekau then led the group.",
+        "In 2014, the group kidnapped more than 270 schoolgirls from Chibok, and gained attention around the world."
+      ],
+      "source": {
+        "name": "Council on Foreign Relations",
+        "url": "https://www.cfr.org/backgrounders/nigerias-battle-boko-haram"
+      }
+    },
+    {
+      "id": "naira-1973",
+      "title": "Why Nigeria gave up the pound for the naira",
+      "facts": [
+        "Until 1973, Nigeria used the Nigerian pound. The pound was divided into shillings, as in Britain.",
+        "On 1 January 1973, Nigeria changed to decimal currency. The naira and the kobo replaced the pound.",
+        "One naira was worth ten shillings, and it was divided into 100 kobo.",
+        "The change had been planned for years. A Decimal Currency Committee was set up in 1962 and reported in 1964.",
+        "The first naira notes came in 50 kobo, 1 naira, 5 naira and 10 naira."
+      ],
+      "source": {
+        "name": "Central Bank of Nigeria",
+        "url": "https://www.cbn.gov.ng/Currency/Oldnotes/1973.html"
+      }
+    },
+    {
+      "id": "kano-1903",
+      "title": "The battle that ended the Sokoto Caliphate",
+      "facts": [
+        "In 1804, Usman dan Fodio led a jihad that created the Sokoto Caliphate, with its seat at the new town of Sokoto.",
+        "In February 1903, British troops captured Kano. The sultan's capital, Sokoto, fell the next month.",
+        "With that, the conquest of the emirates was complete and the whole north was under British control.",
+        "The British ruled the north through the emirs, a system called indirect rule. It was formalised by Frederick Lugard.",
+        "The former Northern and Southern Protectorates were then amalgamated in 1914."
+      ],
+      "source": {
+        "name": "Britannica",
+        "url": "https://www.britannica.com/place/Nigeria/The-arrival-of-the-British"
+      }
+    },
+    {
+      "id": "festac-77",
+      "title": "When Lagos hosted FESTAC 77",
+      "facts": [
+        "From 15 January to 12 February 1977, Lagos hosted FESTAC 77, the Second World Black and African Festival of Arts and Culture.",
+        "Around 16,000 participants from 56 countries in Africa and the African diaspora took part.",
+        "Main venues included the National Theatre and the National Stadium in Lagos, and events also held in Kaduna.",
+        "The festival was funded in the middle of Nigeria's oil boom, and the National Theatre became one of its main venues.",
+        "The official emblem of FESTAC 77 was a replica of the Benin ivory mask."
+      ],
+      "source": {
+        "name": "Wikipedia: FESTAC 77",
+        "url": "https://en.wikipedia.org/wiki/FESTAC_77"
+      }
+    },
+    {
+      "id": "independence-1960",
+      "title": "Why Nigeria became independent in 1960",
+      "facts": [
+        "Nigeria became independent from Britain on 1 October 1960.",
+        "1960 was the Year of Africa: 17 countries gained independence that year, most of them from France. Nigeria was one of the largest.",
+        "Sir Abubakar Tafawa Balewa became the first prime minister, and Lagos was the capital.",
+        "Nigeria became a republic in 1963, with Nnamdi Azikiwe as president.",
+        "After the Second World War, British rule was expensive to run and Nigerian leaders had pushed for self-rule through the 1950s."
+      ],
+      "source": {
+        "name": "Britannica",
+        "url": "https://www.britannica.com/place/Nigeria"
+      }
+    }
+  ]
+}

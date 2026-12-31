@@ -1,0 +1,11 @@
+{
+  "name": "shorts-pipeline",
+  "private": true,
+  "type": "module",
+  "description": "Automated 30-50s YouTube Shorts pipeline: online LLM script, Edge TTS voice, Whisper caption timings, Hyperframes render, YouTube upload.",
+  "scripts": {
+    "shorts": "node src/main.mjs",
+    "script": "node src/generate.mjs",
+    "llm": "node src/llm.mjs --test"
+  }
+}

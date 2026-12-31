@@ -1,0 +1,9 @@
+# Local keys. Never commit them.
+.env
+
+# Build output. The cloud workflow keeps the MP4 as a build artifact instead.
+data/short*.mp4
+data/.short.hf-transaction-*
+data/voice.txt
+project/.hyperframes/
+node_modules/
