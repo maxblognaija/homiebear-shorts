@@ -1,25 +1,25 @@
 {
-  "title": "When thousands of women shut down colonial offices",
-  "description": "Igbo women fought unjust taxes and corrupt chiefs in eastern Nigeria. Their powerful protest changed history.\n\nSource: BlackPast - https://blackpast.org/global-african-history/aba-womens-riots-november-december-1929\n\n#NigerianHistory #AfricanHistory #Homiebear #shorts",
+  "title": "Why British troops burned Benin City in 1897",
+  "description": "British forces attacked Benin City in 1897 after a trade mission was ambushed. They burned the palace, looted thousands of works, and sent them abroad.\n\nSource: British Museum - https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes\n\n#NigerianHistory #BeninBronzes #Homiebear #shorts",
   "tags": [
-    "nigerian history",
-    "women protest",
-    "igbo women",
-    "colonial nigeria",
-    "african history",
-    "homiebear"
+    "nigeria",
+    "benin city",
+    "oba",
+    "british history",
+    "bronzes",
+    "africa"
   ],
-  "script": "Over fifty women were shot dead by colonial troops in late nineteen twenty nine. Thousands of Igbo women in Calabar and Owerri provinces took over eastern Nigeria to stop a brutal new tax. They targeted the corrupt warrant chiefs using a powerful method called sitting on a man. The protesters sang and danced outside a chief house until he resigned. They burned Native Court buildings, released prisoners and blocked train lines to break the system. These brave women proved that colonial power could be challenged and beaten.",
+  "script": "Seven British delegates and two hundred thirty carriers died on a trade mission to Benin City. Britain reacted fast. In February eighteen ninety seven, a British force captured the city. They burned the royal palace and looted thousands of objects. Those famous pieces, mostly brass and ivory, were made by a royal guild since the fifteen hundreds. Many years later, Germany returned twenty of those stolen bronzes to Nigeria. History stays with us until things return home.",
   "meta": {
-    "topic": "The women who shut down colonial offices in 1929",
-    "topicId": "aba-womens-war-1929",
-    "theme": 1,
-    "source": "BlackPast",
-    "url": "https://blackpast.org/global-african-history/aba-womens-riots-november-december-1929",
+    "topic": "Why British troops burned Benin City in 1897",
+    "topicId": "benin-bronzes-1897",
+    "theme": 2,
+    "source": "British Museum",
+    "url": "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "words": 87,
-    "estSeconds": 35,
-    "createdAt": "2027-01-01T17:41:01.511Z"
+    "words": 77,
+    "estSeconds": 31,
+    "createdAt": "2027-01-01T22:34:03.656Z"
   }
 }
