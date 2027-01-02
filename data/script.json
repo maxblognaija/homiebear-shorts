@@ -1,26 +1,26 @@
 {
-  "title": "How two coups in one year led to the Biafra war",
-  "description": "Two violent military takeovers in nineteen sixty six shook Nigeria to its core. This political chaos forced the eastern region to declare independence and start a war.\n\nSource: Britannica - https://www.britannica.com/event/Nigerian-Civil-War\n\n#NigerianHistory #Biafra #Homiebear #shorts",
+  "title": "Did Pele really stop the Nigerian civil war",
+  "description": "The famous football legend visited during the conflict. The real story changed Nigerian sports forever.\n\nSource: BBC Sport Africa - https://www.bbc.com/sport/football/64763393\n\n#NigerianHistory #Pele #Homiebear #shorts",
   "tags": [
-    "nigeria",
-    "biafra",
-    "history",
-    "coup",
-    "africa",
-    "lagos",
-    "military"
+    "nigerian history",
+    "pele nigeria",
+    "nigerian civil war",
+    "santos fc",
+    "otto gloria",
+    "african football",
+    "homiebear"
   ],
-  "script": "Two bloody military coups in just six months tore Nigeria apart. On January fifteenth nineteen sixty six, Major Chukwuma Nzeogwu led a coup that killed the prime minister. General Johnson Aguiyi Ironsi took power next. Then on July twenty ninth, northern officers struck back in a counter coup and killed Ironsi. Yakubu Gowon took over. Thousands of Igbo people died in northern attacks and fled east. On May thirtieth nineteen sixty seven, Emeka Ojukwu declared the east the Republic of Biafra. The war started that July. History shows how quickly political instability turns into total catastrophe.",
+  "script": "Did Pele really stop a civil war just to play football? In nineteen sixty nine, the global star brought his club Santos to Nigeria. They even played a match in Benin City near the active front line. A popular story claims both sides paused the war for forty eight hours to watch him. The BBC reports that this great ceasefire tale is actually not true. Even so, the visit changed Nigerian football forever. Nigeria copied the famous Brazilian style and later won their first Africa Cup of Nations.",
   "meta": {
-    "topic": "How two coups in one year led to the Biafran war",
-    "topicId": "coups-1966",
-    "theme": 3,
-    "source": "Britannica",
-    "url": "https://www.britannica.com/event/Nigerian-Civil-War",
+    "topic": "Did Pele really stop the Nigerian civil war for 48 hours?",
+    "topicId": "pele-ceasefire-1969",
+    "theme": 0,
+    "source": "BBC Sport Africa",
+    "url": "https://www.bbc.com/sport/football/64763393",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "words": 96,
-    "estSeconds": 38,
-    "createdAt": "2027-01-02T06:41:34.875Z"
+    "words": 88,
+    "estSeconds": 35,
+    "createdAt": "2027-01-02T14:28:24.200Z"
   }
 }
