@@ -1,16 +1,16 @@
 {
-  "id": "benin-bronzes-1897",
-  "title": "Why British troops burned Benin City in 1897",
+  "id": "coups-1966",
+  "title": "How two coups in one year led to the Biafran war",
   "facts": [
-    "In January 1897, a British trade mission on its way to Benin City was attacked. Seven British delegates and 230 African carriers were killed.",
-    "In February 1897, a British force captured Benin City.",
-    "The Oba's palace was burned and partly destroyed, and thousands of objects were looted.",
-    "The Benin Bronzes were mostly brass, ivory and wood. They were made from at least the 1500s by a guild working for the Oba.",
-    "In December 2022, Germany returned 20 Benin Bronzes to Nigeria."
+    "On 15 January 1966, a group of army officers led by Major Chukwuma Nzeogwu launched a coup. Prime Minister Abubakar Tafawa Balewa and several regional leaders were killed.",
+    "General Johnson Aguiyi-Ironsi then took power.",
+    "On 29 July 1966, northern officers led a counter-coup and killed Ironsi. Yakubu Gowon became head of state.",
+    "Thousands of Igbo people were killed in attacks in the north, and many fled back to the east.",
+    "On 30 May 1967, Emeka Ojukwu declared the eastern region the Republic of Biafra. The war began in July 1967."
   ],
   "source": {
-    "name": "British Museum",
-    "url": "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes"
+    "name": "Britannica",
+    "url": "https://www.britannica.com/event/Nigerian-Civil-War"
   },
-  "theme": 2
+  "theme": 3
 }

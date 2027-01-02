@@ -1,25 +1,26 @@
 {
-  "title": "Why British troops burned Benin City in 1897",
-  "description": "British forces attacked Benin City in 1897 after a trade mission was ambushed. They burned the palace, looted thousands of works, and sent them abroad.\n\nSource: British Museum - https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes\n\n#NigerianHistory #BeninBronzes #Homiebear #shorts",
+  "title": "How two coups in one year led to the Biafra war",
+  "description": "Two violent military takeovers in nineteen sixty six shook Nigeria to its core. This political chaos forced the eastern region to declare independence and start a war.\n\nSource: Britannica - https://www.britannica.com/event/Nigerian-Civil-War\n\n#NigerianHistory #Biafra #Homiebear #shorts",
   "tags": [
     "nigeria",
-    "benin city",
-    "oba",
-    "british history",
-    "bronzes",
-    "africa"
+    "biafra",
+    "history",
+    "coup",
+    "africa",
+    "lagos",
+    "military"
   ],
-  "script": "Seven British delegates and two hundred thirty carriers died on a trade mission to Benin City. Britain reacted fast. In February eighteen ninety seven, a British force captured the city. They burned the royal palace and looted thousands of objects. Those famous pieces, mostly brass and ivory, were made by a royal guild since the fifteen hundreds. Many years later, Germany returned twenty of those stolen bronzes to Nigeria. History stays with us until things return home.",
+  "script": "Two bloody military coups in just six months tore Nigeria apart. On January fifteenth nineteen sixty six, Major Chukwuma Nzeogwu led a coup that killed the prime minister. General Johnson Aguiyi Ironsi took power next. Then on July twenty ninth, northern officers struck back in a counter coup and killed Ironsi. Yakubu Gowon took over. Thousands of Igbo people died in northern attacks and fled east. On May thirtieth nineteen sixty seven, Emeka Ojukwu declared the east the Republic of Biafra. The war started that July. History shows how quickly political instability turns into total catastrophe.",
   "meta": {
-    "topic": "Why British troops burned Benin City in 1897",
-    "topicId": "benin-bronzes-1897",
-    "theme": 2,
-    "source": "British Museum",
-    "url": "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes",
+    "topic": "How two coups in one year led to the Biafran war",
+    "topicId": "coups-1966",
+    "theme": 3,
+    "source": "Britannica",
+    "url": "https://www.britannica.com/event/Nigerian-Civil-War",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "words": 77,
-    "estSeconds": 31,
-    "createdAt": "2027-01-01T22:34:03.656Z"
+    "words": 96,
+    "estSeconds": 38,
+    "createdAt": "2027-01-02T06:41:34.875Z"
   }
 }
